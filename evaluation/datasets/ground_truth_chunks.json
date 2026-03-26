@@ -1,0 +1,254 @@
+[
+  {
+    "question_id": "q_001",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Secondly, the Primary election is for the most part a fiction and not a fact. In the last election, out of 151 seats reserved for the Scheduled Castes there were Primary elections only in 43. This is because it is impossible for the Scheduled Castes to bear the expenses of two elections—Primary and Final."
+    ],
+    "relevance_type": "primary",
+    "notes": "Primary election system failure statistics"
+  },
+  {
+    "question_id": "q_002",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "But surely there is a difference between a defeat which is a complete rout and a defeat which is almost victory though not a victory. Cricketers know what difference there is between the defeat of a team by a few runs, a defeat by a few wickets and a defeat by one whole innings. The defeat by one whole innings is a complete frustration which a defeat by a few runs is not. Such a frustration when it comes about in the political life of a minority depresses and demoralizes and crushes the spirit of the minority. This must be avoided at any price. Looked at from this point of view there is no doubt that the rule of population-ratio-representation insisted upon by the majority is wrong. What a minority needs is not more representation but effective representation. And what is effective representation? Obviously the effectiveness of representation depends upon its being large enough to give the minority the sense of not being entirely overwhelmed by the majority."
+    ],
+    "relevance_type": "primary",
+    "notes": "Effective representation vs population proportion"
+  },
+  {
+    "question_id": "q_003",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "No country which has the problem of Communal majority and Communal minority is without some kind of an arrangement whereby they agree to share political power. South Africa has such an understanding. So has Canada. The arrangement for sharing political power between the English and the French in Canada is carried to the minutest office. In referring to this fact Mr. Porritt in his book on the Evolution of the Dominion of Canada says: “Conditions at Ottawa, partly due to race and language, and partly to long prevailing ideas as to the distribution of all government patronage, have militated against the Westminster precedent of continuing a member in the chair for two or three parliaments, regardless of the fortunes of political parties at general elections. There is a new speaker at Ottawa for each new House of Commons; and it has long been a custom that when one political party continues in power for two or three parliaments, if the speaker in one parliament is of British extraction the next one shall be a French-Canadian.”"
+    ],
+    "relevance_type": "primary",
+    "notes": "Power-sharing arrangements and international examples"
+  },
+  {
+    "question_id": "q_004",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "(iv) To insist that separate electorates create anti-national spirit is contrary to experience. The Sikhs have separate electorates. But no one can say that the Sikhs are anti-national. The Muslims have had separate electorates right from 1909. Mr. Jinnah had been elected by separate electorates. Yet, Mr. Jinnah was the apostle of Indian Nationalism up to 1935. The Indian Christians have separate electorates. Nonetheless a good lot of them have shown their partiality to the Congress if they have not been actually returned on the Congress ticket. Obviously, nationalism and anti-nationalism have nothing to do with the electoral system. They are the result of extra-electoral forces."
+    ],
+    "relevance_type": "primary",
+    "notes": "Rebuttal to anti-national claim for separate electorates"
+  },
+  {
+    "question_id": "q_005",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Cricketers know what difference there is between the defeat of a team by a few runs, a defeat by a few wickets and a defeat by one whole innings. The defeat by one whole innings is a complete frustration which a defeat by a few runs is not."
+    ],
+    "relevance_type": "secondary",
+    "notes": "Pithy analogy for effective representation"
+  },
+  {
+    "question_id": "q_006",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "They are a body of landless labourers who are entirely dependent upon such employment as the Hindus may choose to give them and on such wages as the Hindus may find it profitable to pay. In the villages in which they live they cannot engage in any trade or occupation, for owing to Untouchability no Hindu will deal with them. It is therefore obvious that there is no way of earning a living which is open to the Untouchables so long as they live in a Ghetto as a dependent part of the Hindu village."
+    ],
+    "relevance_type": "primary",
+    "notes": "Economic argument for separate settlements"
+  },
+  {
+    "question_id": "q_007",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "(v) This argument has no force. It is nothing but escapism. Be that as it may, with free India any objection to separate electorates on such a ground must vanish."
+    ],
+    "relevance_type": "primary",
+    "notes": "Rebuttal to British divide-and-rule argument"
+  },
+  {
+    "question_id": "q_008",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "How can one day in five years devoted to separate voting prevent those who wish to work for their union from carrying out their purposes? It is therefore futile to say that separate electorates for the Untouchables will perpetuate separation."
+    ],
+    "relevance_type": "primary",
+    "notes": "Separate electorates do not promote social separation"
+  },
+  {
+    "question_id": "q_009",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "The Sikhs have separate electorates. But no one can say that the Sikhs are anti-national. Mr. Jinnah was the apostle of Indian Nationalism up to 1935. Obviously, nationalism and anti-nationalism have nothing to do with the electoral system."
+    ],
+    "relevance_type": "secondary",
+    "notes": "Anti-national claim rebuttal (condensed)"
+  },
+  {
+    "question_id": "q_010",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "The proportion set out in the Pact was fixed out of the balance of seats which remained after (i) the share of the other communities had been taken out; (ii) after weightage to other communities had been allotted; and (iii) after seats had been allocated to special interests. This allotment of seats to the Scheduled Castes has resulted in great injustice."
+    ],
+    "relevance_type": "primary",
+    "notes": "Poona Pact representation injustice"
+  },
+  {
+    "question_id": "q_011",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "What is however wrong with the existing weightage is unequal distribution among the various minorities. At present, some minorities have secured a lion’s share and some like the Untouchables have none."
+    ],
+    "relevance_type": "primary",
+    "notes": "Unequal distribution of weightage among minorities"
+  },
+  {
+    "question_id": "q_012",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Separation in religion is not the only test of a minority. Nor is it a good and efficient test. Social discrimination constitutes the real test for determining whether a social group is or is not a minority."
+    ],
+    "relevance_type": "primary",
+    "notes": "Minority definition based on social discrimination"
+  },
+  {
+    "question_id": "q_013",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "As will be seen from Appendix III, the Scheduled Caste candidate who tops the poll in the Primary election fails to succeed in the Final election and the Scheduled Caste candidate who fails in the Primary election tops the poll in the Final election."
+    ],
+    "relevance_type": "primary",
+    "notes": "Empirical evidence for Primary Election failure"
+  },
+  {
+    "question_id": "q_014",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Separation in religion is not the only test of a minority. Social discrimination constitutes the real test. Following this test, Mr. Gandhi has given his opinion that the Scheduled Castes are the only real minority in India."
+    ],
+    "relevance_type": "primary",
+    "notes": "Rebuttal to claim SC are not a minority"
+  },
+  {
+    "question_id": "q_015",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "The Christian community is divided into three sections—Europeans, Anglo-Indians and Indian Christians. In spite of the fact that they all belong to the same religion, each section has a separate electorate. What is decisive is not religious affiliation but social separation."
+    ],
+    "relevance_type": "primary",
+    "notes": "Electorates based on social separation (constitutional example)"
+  },
+  {
+    "question_id": "q_016",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Elections take place once in five years. How can social solidarity be promoted by their devoting one day for voting together? How can one day in five years devoted to separate voting prevent those who wish to work for their union?"
+    ],
+    "relevance_type": "primary",
+    "notes": "Logical argument against perpetuating separation"
+  },
+  {
+    "question_id": "q_017",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "He held out the hope that the fallen shall rise. Indeed he developed a new faith on which this hope was founded. He said: “I profess implicit faith in two articles of my creed. This country of ours is the true land of promise. This race of ours is the chosen race.”"
+    ],
+    "relevance_type": "primary",
+    "notes": "Land of promise / chosen race"
+  },
+  {
+    "question_id": "q_018",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Can the Hindu caste system stand the gale and the wind of an aggression? It is obvious that it cannot. Either for defence or for offence a society must be able to mobilize its forces. With functions and duties exclusively distributed and immutably assigned, what way is there for mobilization? Ninety per cent of the Hindus—Brahmins, Vaishyas and Shudras—could not bear arms under the Hindu social system. How can a country be defended if its army cannot be increased in the hour of its peril? It is not Buddha who weakened Hindu society by his gospel of non-violence. It is the Brahminic theory of Chaturvarnya that has been responsible not only for the defeat but for the decay of Hindu society."
+    ],
+    "relevance_type": "primary",
+    "notes": "Caste system and national defense / mobilization"
+  },
+  {
+    "question_id": "q_019",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "As Abraham Lincoln said, “Politicians are a set of men who have interests aside from the interests of the people and who, to say the most of them are taken as a mass, at least one long step removed from honest men.”"
+    ],
+    "relevance_type": "primary",
+    "notes": "Anti-elitist realist critique"
+  },
+  {
+    "question_id": "q_020",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "The rearing and guiding of a civilization must depend upon its intellectual class. Was there any salt left in him? His profession had lost all its nobility. He had become a pest. The Brahmin systematically preyed on society and profiteered in religion. The Puranas and Shastras which he manufactured in tons are treasure troves of sharp practices which the Brahmins employed to befool, beguile and swindle the common mass of poor, illiterate and superstitious Hindus."
+    ],
+    "relevance_type": "primary",
+    "notes": "Critique of intellectual hegemony"
+  },
+  {
+    "question_id": "q_021",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Who has greater courage—the social reformer who challenges society and invites upon himself excommunication or the political prisoner who challenges Government and incurs sentence of a few months or a few years imprisonment? When the political patriot challenges Government he has whole society to support him. He is praised, admired and elevated as the saviour. Who shows more courage—the social reformer who fights alone or the political patriot who fights under the cover of vast mass of supporters?"
+    ],
+    "relevance_type": "primary",
+    "notes": "Social reform vs political martyrdom"
+  },
+  {
+    "question_id": "q_022",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "A great man must be motivated by the dynamics of a social purpose and must act as the scourge and the scavenger of society."
+    ],
+    "relevance_type": "primary",
+    "notes": "Great man and social purpose"
+  },
+  {
+    "question_id": "q_023",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Military conquerors make epochs, but their permanent effect on society is small."
+    ],
+    "relevance_type": "primary",
+    "notes": "Military conquerors vs societal impact"
+  },
+  {
+    "question_id": "q_024",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Sincerity is necessary but not sufficient; intellect is essential for greatness."
+    ],
+    "relevance_type": "primary",
+    "notes": "Sincerity vs intellect"
+  },
+  {
+    "question_id": "q_025",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Chaturvarnya prevented mobilization and caused military defeat."
+    ],
+    "relevance_type": "primary",
+    "notes": "Chaturvarnya and military defeat"
+  },
+  {
+    "question_id": "q_026",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "The intellectual class lost moral authority and preyed on society."
+    ],
+    "relevance_type": "primary",
+    "notes": "Intellectual class critique"
+  },
+  {
+    "question_id": "q_027",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "India is the true land of promise; the Indian race is the chosen race."
+    ],
+    "relevance_type": "primary",
+    "notes": "Land of promise / chosen race (summary)"
+  },
+  {
+    "question_id": "q_028",
+    "relevant_chunk_ids": [],
+    "ground_truth_texts": [
+      "Social reform demands greater courage than political imprisonment."
+    ],
+    "relevance_type": "primary",
+    "notes": "Social reform courage"
+  }
+]

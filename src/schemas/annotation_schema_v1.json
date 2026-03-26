@@ -1,0 +1,145 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "version": "2.0",
+  "title": "6-Layer Ambedkar Annotation Schema",
+  "description": "Multi-layer semantic annotation for political utility and KG construction",
+  "type": "object",
+  "properties": {
+    "chunk_id": {
+      "type": "string",
+      "description": "Reference to semantic chunk"
+    },
+    "annotations": {
+      "type": "object",
+      "properties": {
+        "discourse_function": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "Normative_Argument",
+                "Constitutional_Interpretation",
+                "Historical_Analysis",
+                "Policy_Critique",
+                "Institutional_Design",
+                "Social_Diagnosis",
+                "Rhetorical_Intervention"
+              ]
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": ["value", "confidence"]
+        },
+        "constitutional_anchors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string",
+                "enum": [
+                  "Equality",
+                  "Liberty",
+                  "Fraternity",
+                  "Social_Justice",
+                  "Federalism",
+                  "Rule_of_Law",
+                  "Democracy"
+                ]
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": ["value", "confidence"]
+          }
+        },
+        "themes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string",
+                "enum": [
+                  "Caste_Discrimination",
+                  "Social_Reform",
+                  "Religion_and_State",
+                  "Labor_and_Economy",
+                  "Political_Representation",
+                  "Education_and_Emancipation",
+                  "Law_vs_Society"
+                ]
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": ["value", "confidence"]
+          }
+        },
+        "stance": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "Reformist",
+                "Structural_Critical",
+                "Constitutionalist",
+                "Pragmatic_Governance",
+                "Moral_Persuasion"
+              ]
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": ["value", "confidence"]
+        },
+        "temporal_scope": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "Colonial_India",
+              "Constitution_Drafting",
+              "Post_Independence",
+              "Timeless_Principle"
+            ]
+          }
+        },
+        "rag_utility": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "misuse_risk": {
+          "type": "string",
+          "enum": ["Low", "Medium", "High"]
+        }
+      },
+      "required": [
+        "discourse_function",
+        "constitutional_anchors",
+        "themes",
+        "stance",
+        "temporal_scope",
+        "rag_utility",
+        "misuse_risk"
+      ]
+    }
+  },
+  "required": ["annotations"]
+}

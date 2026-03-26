@@ -1,0 +1,107 @@
+# =============================================================================
+# SemRAG — ignore everything that is not source/config for the main pipeline
+# (PDF → chunking → entities/graph → retrieval under src/, plus prompts/).
+# =============================================================================
+
+# --- Documentation bundle (papers, internal writeups, extra READMEs) ----------
+docs/
+
+# --- Secrets & local environment --------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Python bytecode & virtual environments ---------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# --- Packaging / build ------------------------------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# --- Test & quality tool caches --------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# --- IDE / editor / OS ------------------------------------------------------
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Optional local tooling (keep out of repo if present) --------------------
+.cursor/
+
+# --- Pipeline I/O: PDFs, JSON intermediates, embeddings, graphs -------------
+# Recreate by running the pipeline; keeps the remote lean and avoids huge blobs.
+data/
+
+# --- Runtime logs -----------------------------------------------------------
+logs/
+*.log
+
+# --- Resume / checkpoint JSON (under repo root or inside src pipeline) -----
+checkpoints/
+src/pipeline/checkpoints/
+
+# --- Evaluation harness outputs (reports, runs) -----------------------------
+evaluation/results/
+
+# --- Evaluation code: only RAGAS + retrieval driver (see exceptions below) ---
+evaluation/*.py
+!evaluation/ragas_evaluator_modified.py
+!evaluation/run_retrieval_for_questions.py
+evaluation/*.md
+
+# --- Optional local packages (full Langfuse + QA integrations) -------------
+src/observability/
+src/integration/
+
+# --- Jupyter / Colab one-offs -----------------------------------------------
+*.ipynb
+.ipynb_checkpoints/
+
+# --- Accidental file backups ------------------------------------------------
+*.backup
+
+# --- NLTK / model download dirs if created inside the project ---------------
+nltk_data/
+
+# --- Root-level ad-hoc scripts & notes (debug, metrics viz, one-off tests) ---
+# Not required to run src/main.py or src/utils/run_pipeline.py.
+/analyze_graph.py
+/check_chunks.py
+/debug_exact_match.py
+/MATCH_RESULTS_VISUAL.py
+/PERCENTAGE_MATCH_ANALYSIS.py
+/ROOT_CAUSE_ANALYSIS.py
+/query_enhancer.py
+/test_langfuse.py
+/test_retrieval_output.py
+/RESEARCH_CHANGELOG.md
+/REWRITE_COMPLETE.md
+/eval_output.log
+/Percentage_output.txt

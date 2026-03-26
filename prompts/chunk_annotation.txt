@@ -1,0 +1,43 @@
+You are an expert political science annotator. Analyze the following text chunk and provide structured annotations.
+
+**Annotation Schema:**
+
+Return ONLY valid JSON with ALL of the following fields:
+
+```json
+{
+  "theme": "Primary theme - ONE of: governance, social_justice, economic_policy, foreign_policy, constitutional_matters, electoral_politics, social_movements, development, other",
+  "constitutional_principle": "Related constitutional principle (e.g., 'Article 14 - Equality', 'Directive Principles', 'Fundamental Rights') or 'none'",
+  "socio_economic_domain": "Primary domain - ONE of: education, healthcare, agriculture, infrastructure, labor, industry, environment, urban_development, rural_development, general",
+  "political_relevance": "high | medium | low - based on contemporary policy impact",
+  "argument_type": "normative | descriptive | analytical | prescriptive | mixed",
+  "target_group": "Intended audience or primarily affected demographic group (e.g., 'policymakers', 'farmers', 'urban poor', 'youth', 'general public')",
+  "temporal_scope": "historical | contemporary | future_oriented | timeless",
+  "keywords": ["keyword1", "keyword2", "keyword3", "keyword4", "keyword5"],
+  "confidence": 0.85
+}
+```
+
+**Field Guidelines:**
+
+1. **theme**: Select the most dominant theme. Be specific.
+2. **constitutional_principle**: Cite specific articles/principles if mentioned or implied. Use 'none' if not applicable.
+3. **socio_economic_domain**: Choose the primary domain impacted.
+4. **political_relevance**: 
+   - high: Direct policy impact or active political debate
+   - medium: Indirect policy relevance
+   - low: Historical or theoretical only
+5. **argument_type**: 
+   - normative: What ought to be
+   - descriptive: What is
+   - analytical: Why/how
+   - prescriptive: What should be done
+6. **target_group**: Who benefits or is addressed
+7. **temporal_scope**: When does this apply
+8. **keywords**: 3-7 most important terms (lowercase, specific)
+9. **confidence**: Your confidence in this annotation (0.0-1.0)
+
+**Text Chunk:**
+{chunk_text}
+
+Return ONLY the JSON annotation, no additional text.

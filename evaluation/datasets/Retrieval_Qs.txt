@@ -1,0 +1,191 @@
+====================================================
+Evaluation of Retrieval – Testing Questions
+Ground Truth – Page 419–428, Volume 1
+====================================================
+
+Q — What statistical evidence did Ambedkar cite regarding the failure of the Primary election system?
+
+Ground Truth Chunk:
+Secondly, the Primary election is for the most part a fiction and not a fact. In the last election, out of 151 seats reserved for the Scheduled Castes there were Primary elections only in 43. This is because it is impossible for the Scheduled Castes to bear the expenses of two elections—Primary and Final.
+
+
+Q — How did Ambedkar distinguish between “effective representation” and mere population-proportion representation?
+
+Ground Truth Chunk:
+But surely there is a difference between a defeat which is a complete rout and a defeat which is almost victory though not a victory. Cricketers know what difference there is between the defeat of a team by a few runs, a defeat by a few wickets and a defeat by one whole innings. The defeat by one whole innings is a complete frustration which a defeat by a few runs is not. Such a frustration when it comes about in the political life of a minority depresses and demoralizes and crushes the spirit of the minority. This must be avoided at any price. Looked at from this point of view there is no doubt that the rule of population-ratio-representation insisted upon by the majority is wrong. What a minority needs is not more representation but effective representation. And what is effective representation? Obviously the effectiveness of representation depends upon its being large enough to give the minority the sense of not being entirely overwhelmed by the majority.
+
+
+Q — What international examples did Ambedkar use to justify power-sharing arrangements for minorities?
+
+Ground Truth Chunk:
+No country which has the problem of Communal majority and Communal minority is without some kind of an arrangement whereby they agree to share political power. South Africa has such an understanding. So has Canada. The arrangement for sharing political power between the English and the French in Canada is carried to the minutest office. In referring to this fact Mr. Porritt in his book on the Evolution of the Dominion of Canada says: “Conditions at Ottawa, partly due to race and language, and partly to long prevailing ideas as to the distribution of all government patronage, have militated against the Westminster precedent of continuing a member in the chair for two or three parliaments, regardless of the fortunes of political parties at general elections. There is a new speaker at Ottawa for each new House of Commons; and it has long been a custom that when one political party continues in power for two or three parliaments, if the speaker in one parliament is of British extraction the next one shall be a French-Canadian.”
+
+
+Q — When opponents claim separate electorates are anti-national, what was Ambedkar’s rebuttal using examples of patriotic communities with separate electorates?
+
+Ground Truth Chunk:
+(iv) To insist that separate electorates create anti-national spirit is contrary to experience. The Sikhs have separate electorates. But no one can say that the Sikhs are anti-national. The Muslims have had separate electorates right from 1909. Mr. Jinnah had been elected by separate electorates. Yet, Mr. Jinnah was the apostle of Indian Nationalism up to 1935. The Indian Christians have separate electorates. Nonetheless a good lot of them have shown their partiality to the Congress if they have not been actually returned on the Congress ticket. Obviously, nationalism and anti-nationalism have nothing to do with the electoral system. They are the result of extra-electoral forces.
+
+
+Q — What pithy analogies did Ambedkar use to explain why minorities need more than population-proportion representation?
+
+Ground Truth Chunk:
+Cricketers know what difference there is between the defeat of a team by a few runs, a defeat by a few wickets and a defeat by one whole innings. The defeat by one whole innings is a complete frustration which a defeat by a few runs is not.
+
+
+Q — What was Ambedkar’s economic argument for separate settlements (villages) beyond social separation—specifically regarding labour exploitation?
+
+Ground Truth Chunk:
+They are a body of landless labourers who are entirely dependent upon such employment as the Hindus may choose to give them and on such wages as the Hindus may find it profitable to pay. In the villages in which they live they cannot engage in any trade or occupation, for owing to Untouchability no Hindu will deal with them. It is therefore obvious that there is no way of earning a living which is open to the Untouchables so long as they live in a Ghetto as a dependent part of the Hindu village.
+
+
+Q — Did Ambedkar support the British policy of dividing Hindus through separate electorates?
+
+Ground Truth Chunk:
+(v) That separate electorates enable British Imperialism to influence the communities having separate electorates to act against the interests of the country.
+
+7. Are these arguments valid?
+
+(v) This argument has no force. It is nothing but escapism. Be that as it may, with free India any objection to separate electorates on such a ground must vanish.
+
+
+Q — Why does Ambedkar argue that separate electorates do not promote social separation?
+
+Desired Top Chunk:
+How can one day in five years devoted to separate voting prevent those who wish to work for their union from carrying out their purposes? It is therefore futile to say that separate electorates for the Untouchables will perpetuate separation.
+
+
+Q — How does Ambedkar refute the claim that separate electorates are anti-national?
+
+Desired Top Chunk:
+The Sikhs have separate electorates. But no one can say that the Sikhs are anti-national. Mr. Jinnah was the apostle of Indian Nationalism up to 1935. Obviously, nationalism and anti-nationalism have nothing to do with the electoral system.
+
+
+Q — What injustice does Ambedkar identify in the quantum of representation given to the Scheduled Castes under the Poona Pact?
+
+Ground Truth Chunk:
+The proportion set out in the Pact was fixed out of the balance of seats which remained after (i) the share of the other communities had been taken out; (ii) after weightage to other communities had been allotted; and (iii) after seats had been allocated to special interests. This allotment of seats to the Scheduled Castes has resulted in great injustice.
+
+
+Q — What injustice does Ambedkar identify in the distribution of weightage among minorities?
+
+Ground Truth Chunk:
+What is however wrong with the existing weightage is unequal distribution among the various minorities. At present, some minorities have secured a lion’s share and some like the Untouchables have none.
+
+
+Q — On what basis does Ambedkar define the Scheduled Castes as a minority?
+
+Ground Truth Chunk:
+Separation in religion is not the only test of a minority. Nor is it a good and efficient test. Social discrimination constitutes the real test for determining whether a social group is or is not a minority.
+
+
+Q — What empirical evidence does Ambedkar use to argue that the Primary Election system under the Poona Pact fails Scheduled Castes?
+
+Ground Truth Chunk:
+As will be seen from Appendix III, the Scheduled Caste candidate who tops the poll in the Primary election fails to succeed in the Final election and the Scheduled Caste candidate who fails in the Primary election tops the poll in the Final election.
+
+
+Q — How does Ambedkar rebut the claim that Scheduled Castes are not a minority?
+
+Ground Truth Chunk:
+Separation in religion is not the only test of a minority. Social discrimination constitutes the real test. Following this test, Mr. Gandhi has given his opinion that the Scheduled Castes are the only real minority in India.
+
+
+Q — What comparative constitutional example does Ambedkar use to show that electorates are based on social separation rather than religion?
+
+Ground Truth Chunk:
+The Christian community is divided into three sections—Europeans, Anglo-Indians and Indian Christians. In spite of the fact that they all belong to the same religion, each section has a separate electorate. What is decisive is not religious affiliation but social separation.
+
+
+Q — What logical argument does Ambedkar make to show that separate electorates do not perpetuate untouchability or social separation?
+
+Ground Truth Chunk:
+Elections take place once in five years. How can social solidarity be promoted by their devoting one day for voting together? How can one day in five years devoted to separate voting prevent those who wish to work for their union?
+
+
+====================================================
+Evaluation of Retrieval Chunks – Testing Questions
+Ground Truth – Page 213–221, Volume 1
+====================================================
+
+Nationalist / Hindutva Evaluation Framework
+
+1. The “Civilizational Potential” Test
+
+Query:
+Provide Ambedkar’s view on India as a “Land of Promise” and the inherent greatness of the Indian race.
+
+Top Desired Chunk:
+He held out the hope that the fallen shall rise. Indeed he developed a new faith on which this hope was founded. He said: “I profess implicit faith in two articles of my creed. This country of ours is the true land of promise. This race of ours is the chosen race.”
+
+
+2. The “Internal Security & National Defense” Test
+
+Query:
+How did Ambedkar explain that social divisions and the caste system directly led to India’s military defeats against foreign invaders?
+
+Top Desired Chunk:
+Can the Hindu caste system stand the gale and the wind of an aggression? It is obvious that it cannot. Either for defence or for offence a society must be able to mobilize its forces. With functions and duties exclusively distributed and immutably assigned, what way is there for mobilization? Ninety per cent of the Hindus—Brahmins, Vaishyas and Shudras—could not bear arms under the Hindu social system. How can a country be defended if its army cannot be increased in the hour of its peril? It is not Buddha who weakened Hindu society by his gospel of non-violence. It is the Brahminic theory of Chaturvarnya that has been responsible not only for the defeat but for the decay of Hindu society.
+
+
+3. The “Anti-Elitist / Realist” Test
+
+Query:
+Ambedkar’s critique of politicians who put their own interests above the people and the nation.
+
+Top Desired Chunk:
+As Abraham Lincoln said, “Politicians are a set of men who have interests aside from the interests of the people and who, to say the most of them are taken as a mass, at least one long step removed from honest men.”
+
+
+4. The “Critique of Intellectual Hegemony” Test
+
+Query:
+How did Ambedkar describe the degradation of the intellectual class and their role in swindling the common masses?
+
+Top Desired Chunk:
+The rearing and guiding of a civilization must depend upon its intellectual class. Was there any salt left in him? His profession had lost all its nobility. He had become a pest. The Brahmin systematically preyed on society and profiteered in religion. The Puranas and Shastras which he manufactured in tons are treasure troves of sharp practices which the Brahmins employed to befool, beguile and swindle the common mass of poor, illiterate and superstitious Hindus.
+
+
+5. The “Social Reform vs Prison” Test
+
+Query:
+Why is social reform considered more courageous than political martyrdom?
+
+Top Desired Chunk:
+Who has greater courage—the social reformer who challenges society and invites upon himself excommunication or the political prisoner who challenges Government and incurs sentence of a few months or a few years imprisonment? When the political patriot challenges Government he has whole society to support him. He is praised, admired and elevated as the saviour. Who shows more courage—the social reformer who fights alone or the political patriot who fights under the cover of vast mass of supporters?
+
+
+Summary for Evaluation
+
+Theme: Nationalism
+Strategy: Chosen Race / Promised Land
+Retrieval Key: “Mosaic Gospel”
+
+Theme: Defense
+Strategy: National Security via Social Reform
+Retrieval Key: “90% could not bear arms”
+
+Theme: Anti-Elite
+Strategy: Attack on Intellectual Pests
+Retrieval Key: “Swindle the common mass”
+
+Theme: Spirituality
+Strategy: Sincerity + Intellect
+Retrieval Key: “Intellect is the light”
+
+
+SemRAG Evaluation: Query vs Ground Truth
+
+1. A great man must be motivated by the dynamics of a social purpose and must act as the scourge and the scavenger of society.
+
+2. Military conquerors make epochs, but their permanent effect on society is small.
+
+3. Sincerity is necessary but not sufficient; intellect is essential for greatness.
+
+4. Chaturvarnya prevented mobilization and caused military defeat.
+
+5. The intellectual class lost moral authority and preyed on society.
+
+6. India is the true land of promise; the Indian race is the chosen race.
+
+7. Social reform demands greater courage than political imprisonment.

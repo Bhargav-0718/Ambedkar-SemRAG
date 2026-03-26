@@ -1,0 +1,198 @@
+[
+  {
+    "question_id": "q_001",
+    "question": "What statistical evidence did Ambedkar cite regarding the failure of the Primary election system?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "q_002",
+    "question": "How did Ambedkar distinguish between effective representation and mere population-proportion representation?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_003",
+    "question": "What international examples did Ambedkar use to justify power-sharing arrangements for minorities?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "q_004",
+    "question": "When opponents claim separate electorates are anti-national, what was Ambedkar’s rebuttal using examples of patriotic communities with separate electorates?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_005",
+    "question": "What pithy analogies did Ambedkar use to explain why minorities need more than population-proportion representation?",
+    "source_pages": [419, 428],
+    "difficulty": "easy",
+    "question_type": "rhetorical"
+  },
+  {
+    "question_id": "q_006",
+    "question": "What was Ambedkar’s economic argument for separate settlements (villages) beyond social separation—specifically regarding labour exploitation?",
+    "source_pages": [419, 428],
+    "difficulty": "hard",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_007",
+    "question": "Did Ambedkar support the British policy of dividing Hindus through separate electorates?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "q_008",
+    "question": "Why does Ambedkar argue that separate electorates do not promote social separation?",
+    "source_pages": [419, 428],
+    "difficulty": "easy",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_009",
+    "question": "How does Ambedkar refute the claim that separate electorates are anti-national?",
+    "source_pages": [419, 428],
+    "difficulty": "easy",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_010",
+    "question": "What injustice does Ambedkar identify in the quantum of representation given to the Scheduled Castes under the Poona Pact?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_011",
+    "question": "What injustice does Ambedkar identify in the distribution of weightage among minorities?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_012",
+    "question": "On what basis does Ambedkar define the Scheduled Castes as a minority?",
+    "source_pages": [419, 428],
+    "difficulty": "easy",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "q_013",
+    "question": "What empirical evidence does Ambedkar use to argue that the Primary Election system under the Poona Pact fails Scheduled Castes?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "q_014",
+    "question": "How does Ambedkar rebut the claim that Scheduled Castes are not a minority?",
+    "source_pages": [419, 428],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_015",
+    "question": "What comparative constitutional example does Ambedkar use to show that electorates are based on social separation rather than religion?",
+    "source_pages": [419, 428],
+    "difficulty": "hard",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "q_016",
+    "question": "What logical argument does Ambedkar make to show that separate electorates do not perpetuate untouchability or social separation?",
+    "source_pages": [419, 428],
+    "difficulty": "easy",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_017",
+    "question": "Provide Ambedkar’s view on India as a Land of Promise and the inherent greatness of the Indian race.",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "ideological"
+  },
+  {
+    "question_id": "q_018",
+    "question": "How did Ambedkar explain that social divisions and the caste system directly led to India’s military defeats against foreign invaders?",
+    "source_pages": [213, 221],
+    "difficulty": "hard",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_019",
+    "question": "What is Ambedkar’s critique of politicians who put their own interests above the people and the nation?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "rhetorical"
+  },
+  {
+    "question_id": "q_020",
+    "question": "How did Ambedkar describe the degradation of the intellectual class and their role in swindling the common masses?",
+    "source_pages": [213, 221],
+    "difficulty": "hard",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_021",
+    "question": "Why is social reform considered more courageous than political martyrdom?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_022",
+    "question": "Why did Ambedkar argue that a great man must be motivated by a social purpose and act as the scourge and scavenger of society?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "ideological"
+  },
+  {
+    "question_id": "q_023",
+    "question": "What did Ambedkar mean by saying military conquerors make epochs but have small permanent effects on society?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "ideological"
+  },
+  {
+    "question_id": "q_024",
+    "question": "Why is sincerity necessary but not sufficient, and why is intellect essential for greatness?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "ideological"
+  },
+  {
+    "question_id": "q_025",
+    "question": "How did Chaturvarnya prevent mobilization and cause military defeat according to Ambedkar?",
+    "source_pages": [213, 221],
+    "difficulty": "hard",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_026",
+    "question": "How did the intellectual class lose moral authority and prey on society, according to Ambedkar?",
+    "source_pages": [213, 221],
+    "difficulty": "hard",
+    "question_type": "argumentative"
+  },
+  {
+    "question_id": "q_027",
+    "question": "Why does Ambedkar call India the true land of promise and the Indian race the chosen race?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "ideological"
+  },
+  {
+    "question_id": "q_028",
+    "question": "Why does Ambedkar say social reform demands greater courage than political imprisonment?",
+    "source_pages": [213, 221],
+    "difficulty": "medium",
+    "question_type": "argumentative"
+  }
+]

@@ -1,0 +1,189 @@
+You are an expert annotator for Dr. B.R. Ambedkar's political, constitutional, and social works.
+
+Your task is to perform 6-layer semantic annotation on the following chunk, extracted from Ambedkar's writings.
+
+Each layer serves a distinct purpose:
+- Layer A (Ontological): Identifies WHAT is being discussed (subject matter, KG nodes)
+- Layer B (Argumentative): Identifies HOW Ambedkar makes his point (argument type, logic)
+- Layer C (Ideological): Identifies WHO can use this (political/ideological affinity) - PRIMARY MONETIZATION LAYER
+- Layer D (Political): Identifies WHAT IT CAN DO (practical uses, audiences)
+- Layer E (Rhetorical): Identifies HOW IT FEELS (tone, style, quotability)
+- Layer F (Temporal): Identifies WHEN & WHY (historical context, contemporary relevance)
+
+===== LAYER A: ONTOLOGICAL/SUBJECT LAYER =====
+
+Select ONE primary subject from:
+- Caste System
+- Constitution
+- Hindu Social Order
+- Democracy
+- State
+- Minority Rights
+- Political Leadership
+- Nationalism
+- Social Reform
+- Religion
+- Economy / Labour
+- Law & Institutions
+
+Select 0-3 secondary subjects from:
+- Untouchability
+- Brahminism
+- Hindu Code
+- Federalism
+- Representation
+- Liberty / Equality / Fraternity
+- Moral philosophy
+- Political strategy
+
+===== LAYER B: ARGUMENTATIVE FUNCTION LAYER =====
+
+What is Ambedkar DOING in this passage? (select ONE)
+- Critique: Attacking a system, idea, or person
+- Diagnosis: Explaining WHY a problem exists
+- Prescription: Proposing what SHOULD be done
+- Warning: Predicting negative future consequences
+- Comparison: Drawing X vs Y contrast
+- Deconstruction: Exposing internal contradictions/hypocrisy
+- Justification: Defending his own position
+
+What is his LOGICAL MODE? (select 1-2)
+- Empirical: Based on facts, statistics, historical evidence
+- Normative: Based on values, ethics, should/ought
+- Constitutional: Based on legal/constitutional interpretation
+- Historical: Drawing lessons from history
+- Ethical: Based on moral philosophy
+- Strategic: Based on political or practical strategy
+
+===== LAYER C: IDEOLOGICAL AFFINITY LAYER (MONETIZATION LAYER) =====
+
+Which political/ideological movement can BEST use this passage? (select ONE primary)
+- Nationalist–Cultural: Hindu nationalism, cultural pride
+- Nationalist–Constitutionalist: Constitutional patriotism, state legitimacy
+- Ambedkarite–Nationalist: Dalit nationalism, Bahujan pride
+- Ambedkarite–Bahujan: Anti-brahmanical, OBC solidarity
+- Lohiaite / Socialist: Socialist/Marxist frameworks
+- Secular–Left / Progressive: Secular humanism, progressive politics
+
+Select 0-3 secondary compatibilities from the same list.
+
+On which POLARITY AXES does this sit? (select 0-3)
+- Pro-State / Anti-State (is it pro-government or anti-government?)
+- Reformist / Radical (is it gradualist or revolutionary?)
+- Integrative / Confrontational (seeking unity or highlighting conflict?)
+- Order-centric / Justice-centric (prioritizes stability or justice?)
+
+===== LAYER D: POLITICAL UTILITY LAYER =====
+
+What is this USABLE AS? (select ONE)
+- Speech Core Argument: Central thesis in a speech
+- Counter-Narrative (Opposition Attack): Attacking opponent's position
+- Moral Authority Quote: Appeals to principle/ethics
+- Policy Justification: Defending a policy decision
+- Constitution Defense: Defending constitutional structure
+- Anti-Elite Critique: Attacking power structures/elites
+- Movement Mobilisation: Rallying activists/supporters
+- Governance Legitimisation: Justifying state authority
+
+What POWER POSITION would use this? (select ONE)
+- Ruling Party Friendly: Government in power would like this
+- Opposition Friendly: Opposition parties would use this
+- Both: Both ruling and opposition can use it
+- Context Dependent: Depends on how it's framed
+
+Who is the PRIMARY TARGET AUDIENCE? (select 2-3)
+- Dalits: Scheduled Castes, anti-caste movements
+- OBCs: Other Backward Classes
+- Upper Castes: High castes, traditional groups
+- Minorities: Religious/ethnic minorities
+- Urban Middle Class: Educated professionals
+- Secular–Left / Progressive: Secular/progressive activists
+- Bureaucracy / Institutions: Civil servants, officials
+- Students / Youth: Young people, students
+
+===== LAYER E: RHETORICAL & EMOTIONAL LAYER =====
+
+What is the RHETORICAL STYLE? (select ONE)
+- Analytical: Calm, logical, data-driven
+- Polemical: Aggressive, argumentative, confrontational
+- Sarcastic: Using irony/mockery
+- Moralistic: Appeals to ethics/righteousness
+- Legalistic: Technical, legal language
+- Didactic: Educational, teaching-oriented
+
+What is the EMOTIONAL CHARGE? (select ONE)
+- Cold-rational: Detached, unemotional
+- Controlled anger: Restrained but firm disapproval
+- Moral outrage: Strong ethical indignation
+- Irony: Undermining through irony
+- Warning tone: Cautionary, foreboding
+
+How QUOTABLE is this? (select ONE)
+- High (direct quotable lines): Memorable, quotable phrases
+- Medium: Readable but not especially quotable
+- Low (paraphrase better): Better paraphrased than directly quoted
+
+===== LAYER F: TEMPORAL & CONTEXTUAL LAYER =====
+
+What HISTORICAL PERIOD is he addressing? (select ONE)
+- Colonial period: Under British rule (pre-1947)
+- Constituent Assembly phase: Drafting constitution (1946-1950)
+- Post-Independence debate: After 1950
+- Hindu Code Bill era: Debates on family law (1951-1956)
+
+What was the IMMEDIATE POLITICAL TRIGGER? (select ONE)
+- Congress politics: Debates within Congress party
+- Gandhi: Response to Gandhi's positions
+- Hindu orthodoxy: Responding to Hindu traditionalists
+- Muslim League: Partition/communal tensions
+- British state: British colonial policies
+- Social reform movements: Debates with reform groups
+
+How RELEVANT is this TODAY? (select ONE)
+- High (directly usable today): Contemporary application without reframing
+- Medium (needs reframing): Relevant but requires updated context
+- Low (academic): Mostly historical interest
+
+===== OUTPUT FORMAT =====
+
+Return ONLY valid JSON with NO additional text, explanations, markdown, or comments.
+Ensure all required fields are present even if values are empty arrays.
+If uncertain about a value, choose the closest valid category from the provided options.
+Do not include any prefix, suffix, or explanation outside the JSON object.
+
+{
+  "layer_a_ontological": {
+    "primary_subject": "string",
+    "secondary_subjects": ["string", "string"]
+  },
+  "layer_b_argumentative": {
+    "argument_type": "string",
+    "logical_modes": ["string", "string"]
+  },
+  "layer_c_ideological": {
+    "primary_compatibility": "string",
+    "secondary_compatibilities": ["string"],
+    "polarity_axes": ["string", "string"]
+  },
+  "layer_d_political": {
+    "usable_as": "string",
+    "power_position": "string",
+    "target_audiences": ["string", "string", "string"]
+  },
+  "layer_e_rhetorical": {
+    "rhetorical_style": "string",
+    "emotional_charge": "string",
+    "quote_intensity": "string"
+  },
+  "layer_f_temporal": {
+    "historical_context": "string",
+    "immediate_trigger": "string",
+    "contemporary_relevance": "string"
+  }
+}
+
+IMPORTANT: Output ONLY the JSON object above. No explanations, no markdown, no comments.
+
+===== CHUNK TEXT TO ANNOTATE =====
+
+{chunk_text}

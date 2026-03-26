@@ -1,0 +1,35 @@
+# Production SemRAG Pipeline - Requirements
+
+# === PDF Processing ===
+pdfplumber>=0.10.0
+PyMuPDF>=1.23.0
+
+# === NLP & Text Processing ===
+nltk>=3.8
+
+# === Embeddings & Vector Operations ===
+numpy>=1.24.0
+
+# === LLM APIs ===
+google-genai>=0.3.0
+groq>=0.9.0  # Groq API for Llama models
+openai>=1.0.0  # For Ollama API (OpenAI-compatible)
+
+# === Graph & Community Detection ===
+networkx>=3.2
+python-louvain>=0.16  # Community detection
+
+# === Observability & Tracking ===
+langfuse>=2.0.0
+
+# === Utilities ===
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+scikit-learn>=1.3.0
+
+# === Vector Store ===
+pinecone-client>=3.0.0
+
+# === Evaluation ===
+ragas >=0.1.0  # For evaluation metrics and utilities
+reportlab>=4.0.0
